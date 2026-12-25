@@ -1,0 +1,11 @@
+/* MUS 109 deck additions. Sizes are in canvas pixels (960x700), so figures keep
+   the same share of the slide in any window. */
+.reveal section img { max-height: 430px; }
+.reveal .slide-split__media img { max-height: 420px; }
+/* Figures from Mix Diagrams have dark text on a light ground. */
+.reveal section img[src*="mix-diagrams"], .reveal section img[src*="figures/"] { background: #fff; }
+.reveal section p.source { font-size: 0.5em; color: var(--fg-mute); }
+/* The theme's compact slides cover text and lists, but not tables or figures. */
+.reveal section.compact > table { font-size: 0.6em; }
+.reveal section.compact > table :is(td, th) { padding-top: 0.3em; padding-bottom: 0.3em; }
+.reveal section.compact img { max-height: 330px; }

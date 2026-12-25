@@ -1,0 +1,10 @@
+{{- /* Copy of the theme hook. The theme file ends in a newline, which puts a
+       space between a link and the punctuation after it. This one trims it. */ -}}
+{{- /* Root-relative links written in content (`/projects/project-1/`) must be
+       prefixed with the baseURL path, or they 404 on a site published under a
+       subpath. See _partials/rel.html for why relURL does not do this. */ -}}
+<a href="{{ partial "rel.html" .Destination }}"
+  {{- with .Title }} title="{{ . }}"{{ end }}
+  {{- if or (hasPrefix .Destination "http://") (hasPrefix .Destination "https://") }} rel="noopener"{{ end -}}
+>{{ .Text }}</a>
+{{- /* trim */ -}}

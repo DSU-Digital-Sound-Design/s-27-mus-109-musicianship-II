@@ -1,0 +1,57 @@
+groups:
+  - group: Ear training
+    items:
+      - name: Listening Room
+        url: "https://listening-room.tatecarson.workers.dev"
+        desc: "EQ, compression and reverb practice in your browser. Our main practice tool."
+      - name: Warm-ups
+        url: "/tools/warm-ups/"
+        desc: "All 38 ungraded listening games, grouped by topic."
+      - name: How we use Listening Room
+        url: "/tools/listening-room/"
+        desc: "Practice settings, exercise types and how to turn in a quiz."
+      - name: WebTET
+        url: "https://webtet.net/apcl/"
+        desc: "The practice modules that go with the Corey textbook."
+
+  - group: Diagrams
+    items:
+      - name: MUS 109 Mix Diagrams install guide
+        url: "/tools/mix-diagrams-install/"
+        desc: "ReaPack, ReaImGui and the tool, for Windows and Mac."
+      - name: MUS 109 Mix Diagrams workflow guide
+        url: "/tools/mix-diagrams-workflow/"
+        desc: "From a song to finished figures in Word or Google Docs."
+      - name: REAPER
+        url: "https://www.reaper.fm/download.php"
+        desc: "Version 7 or newer. Free 60-day evaluation."
+      - name: diagrams.net
+        url: "https://app.diagrams.net/"
+        desc: "Opens the .drawio copy of each figure if you want to move a label."
+
+  - group: Analysis
+    items:
+      - name: EBU Tech 3286 (PDF)
+        url: "https://tech.ebu.ch/docs/tech/tech3286.pdf"
+        desc: "The listening assessment method behind our discussion guide."
+      - name: Listening and discussion guide
+        url: "/lectures/week-4/guided-listening/"
+        desc: "Questions to ask of any recording."
+      - name: AllMusic
+        url: "https://www.allmusic.com/"
+        desc: "Reviews and production credits."
+      - name: Discogs
+        url: "https://www.discogs.com/"
+        desc: "Release details and technical credits."
+
+  - group: Buying uncompressed music
+    items:
+      - name: Bandcamp
+        url: "https://bandcamp.com/"
+        desc: "Choose WAV or FLAC when you download."
+      - name: Qobuz
+        url: "https://www.qobuz.com/us-en/shop"
+        desc: "Lossless downloads by the track."
+      - name: HDtracks
+        url: "https://www.hdtracks.com/"
+        desc: "Lossless and high-resolution downloads."
